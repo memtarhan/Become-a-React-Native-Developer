@@ -1,16 +1,7 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import Game from "./Game";
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-    </View>
-  );
+    return (
+        <Game/>
+    );
 }
-
-const styles = StyleSheet.create({
-    container: {
-        flex: 1,
-        backgroundColor: "#ddd",
-    }
-})
